@@ -1,0 +1,22 @@
+[
+  {
+    "path": "src/a.ts",
+    "line": 10,
+    "body": "Nit: consider renaming this variable."
+  },
+  {
+    "path": "src/a.ts",
+    "line": 11,
+    "body": "nit consider renaming this variable"
+  },
+  {
+    "path": "src/auth.ts",
+    "line": 42,
+    "body": "This can throw when user is null; add a guard before reading id."
+  },
+  {
+    "path": "src/b.ts",
+    "line": 1,
+    "body": "Looks good overall."
+  }
+]

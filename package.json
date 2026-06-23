@@ -1,0 +1,25 @@
+{
+  "name": "pull-request-review-noise-filter",
+  "version": "0.1.0",
+  "description": "Reduce noisy AI pull-request review comments into an actionable queue.",
+  "type": "module",
+  "bin": {
+    "pull-request-review-noise-filter": "./src/cli.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "check": "node --test && node src/cli.js --input examples/comments.json --format markdown"
+  },
+  "keywords": [
+    "ai-agents",
+    "pull-request",
+    "code-review",
+    "developer-tools",
+    "review-noise",
+    "cli"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
